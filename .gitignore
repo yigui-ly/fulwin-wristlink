@@ -1,0 +1,28 @@
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+local.properties
+*.apk
+*.aab
+cheryApp/
+*.jks
+*.keystore
+.env
+captures/
+*.log
+*.hprof
+T3-Gemini-Orchestrator.md
+AGENTS.md
+参考图/
+
+# 开发期调试/逆向辅助模块（仅保留本地，不纳入公开仓库）
+android/spoof/
+android/spoof-stubs/
+android/ingeeklog/
+android/netlog/
+android/vckprobe/
+
+# 厂商原生库（如 libcarkey.so）：需自行从本地官方 App 提取，仓库不包含
+**/jniLibs/**/*.so

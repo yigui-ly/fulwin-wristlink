@@ -1,0 +1,78 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle electric cyan energy glow beneath the Chery apex -->
+    <path
+        android:pathData="M34,54 A20,14 0,1 1,74 54 A20,14 0,1 1,34 54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="53"
+                android:gradientRadius="22"
+                android:type="radial">
+                <item android:color="#3800D1FF" android:offset="0.0" />
+                <item android:color="#0000D1FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Iconic Chery sculpted oval C-ring (open apex crest) -->
+    <path
+        android:pathData="M49.5,38.4 C35.2,39.4 25.5,46.0 25.5,54.2 C25.5,63.2 38.3,70.2 54.0,70.2 C69.7,70.2 82.5,63.2 82.5,54.2 C82.5,46.0 72.8,39.4 58.5,38.4 L57.4,41.6 C68.8,42.7 77.6,47.9 77.6,54.2 C77.6,61.0 67.0,66.4 54.0,66.4 C41.0,66.4 30.4,61.0 30.4,54.2 C30.4,47.9 39.2,42.7 50.6,41.6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="25.5"
+                android:startY="38.4"
+                android:endX="82.5"
+                android:endY="70.2"
+                android:type="linear">
+                <item android:color="#F4F8FC" android:offset="0.0" />
+                <item android:color="#C7D6E4" android:offset="0.48" />
+                <item android:color="#95ADC2" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Chery signature rising 'A / 人' twin wings -->
+    <path
+        android:pathData="M54.0,33.2 L38.2,64.8 L44.0,65.8 L54.0,44.2 L64.0,65.8 L69.8,64.8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54.0"
+                android:startY="33.2"
+                android:endX="54.0"
+                android:endY="66.0"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#DCE8F3" android:offset="0.65" />
+                <item android:color="#A7C0D6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Fulwin electric cyan dynamic crossbar / energy arc inside the A-crest -->
+    <path
+        android:pathData="M45.8,56.8 Q54.0,52.2 62.2,56.8 L60.6,59.7 Q54.0,56.2 47.4,59.7 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="45.8"
+                android:startY="56.8"
+                android:endX="62.2"
+                android:endY="56.8"
+                android:type="linear">
+                <item android:color="#00D1FF" android:offset="0.0" />
+                <item android:color="#6BF0FF" android:offset="0.5" />
+                <item android:color="#00D1FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle top highlight spark above the Chery crest -->
+    <path
+        android:pathData="M51.2,30.6 L56.8,30.6 L54.0,27.8 Z"
+        android:fillColor="#00D1FF" />
+</vector>
